@@ -52,16 +52,7 @@ I'm a **Full-Stack Developer from Bangladesh** focused on building **fast, scala
 
 ---
 
-## 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=MamunUrRashidAIUB&show_icons=true&theme=tokyonight" />
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MamunUrRashidAIUB&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
 
 ## 📈 Contribution Graph
 
