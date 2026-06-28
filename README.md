@@ -1,22 +1,25 @@
 <div align="center">
 
-<!-- Dynamic header with gradient banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Md%20Mamun%20Ur%20Rashid&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%94%20Bangladesh&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Md%20Mamun%20Ur%20Rashid&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%94%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=58&descSize=18&animation=fadeIn" />
 
-<!-- Typing animation -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Crafting+scalable+web+apps+from+scratch+%F0%9F%9A%80;React+%7C+Node.js+%7C+MongoDB+%7C+Express;Clean+code.+Thoughtful+design.+Real+impact.;Open+to+internships+%26+freelance+work+%F0%9F%91%8B" alt="Typing SVG" />
 
 <br/>
 
-<!-- Social badges — clean monochrome pill style -->
 [![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-mamunurrashid.netlify.app-8B5CF6?style=flat-square&labelColor=1a1a2e)](https://mamunurrashid.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Md_Mamun_Ur_Rashid-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/md-mamun-ur-rashid-7a95ab251)
-[![Email](https://img.shields.io/badge/Email-md.mamun.ur.rashid.cse-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:md.mamun.ur.rashid.cse@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:md.mamun.ur.rashid.cse@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=MamunUrRashidAIUB&style=flat-square&color=8B5CF6&label=Profile+Views)](https://github.com/MamunUrRashidAIUB)
 
-</div>
-
 <br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MamunUrRashidAIUB/MamunUrRashidAIUB/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MamunUrRashidAIUB/MamunUrRashidAIUB/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MamunUrRashidAIUB/MamunUrRashidAIUB/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
 
 ---
 
@@ -108,9 +111,7 @@ const mamun = {
 
 <div align="center">
 
-> *"First, solve the problem. Then, write the code."* — John Johnson
-
-<br/>
+> *"First, solve the problem. Then, write the code."*
 
 **Building. Learning. Shipping. 🚀**
 
